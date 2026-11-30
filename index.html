@@ -224,41 +224,56 @@
     </article>
 
     <!-- Music Matcher -->
-    <div style="margin-top:28px">
-      <article class="card card-wide reveal">
-        <div class="card-media mm-media">
-          <div class="browser">
-            <div class="browser-bar"><span></span><span></span><span></span><em>music-matcher · scan result</em></div>
-            <button type="button" data-gallery="mm" data-index="0" aria-label="Enlarge screenshot"><img src="assets/img/mm-result-happy.webp" alt="AI detects a happy mood and recommends Thai songs" loading="lazy"></button>
-          </div>
-          <div class="mm-thumbs">
-            <button type="button" data-gallery="mm" data-index="1"><img src="assets/img/mm-result-angry.webp" alt="Angry mood detected with matching songs" loading="lazy"></button>
-            <button type="button" data-gallery="mm" data-index="2"><img src="assets/img/mm-scan.webp" alt="Face scan upload page" loading="lazy"></button>
-            <button type="button" data-gallery="mm" data-index="3"><img src="assets/img/mm-landing.webp" alt="Landing page" loading="lazy"></button>
-            <button type="button" data-gallery="mm" data-index="4"><img src="assets/img/mm-browse.webp" alt="Browse song database" loading="lazy"></button>
-            <button type="button" data-gallery="mm" data-index="5"><img src="assets/img/mm-liked.webp" alt="Liked songs playlist" loading="lazy"></button>
-            <button type="button" data-gallery="mm" data-index="6"><img src="assets/img/mm-ai-model.webp" alt="Admin: AI model management — switch FER models live" loading="lazy"></button>
-            <button type="button" data-gallery="mm" data-index="7"><img src="assets/img/mm-admin-songs.webp" alt="Admin: song database with genres and moods" loading="lazy"></button>
-            <button type="button" data-gallery="mm" data-index="8"><img src="assets/img/mm-categories.webp" alt="Admin: mood categories" loading="lazy"></button>
-          </div>
-        </div>
-        <div class="card-body">
+    <article class="case reveal" aria-labelledby="mm-title" style="margin-top:28px">
+      <div class="case-top">
+        <div>
           <span class="tag">AI Vision</span>
-          <h3>Music Matcher</h3>
-          <p data-i18n="mm.lead">A web app that reads your mood from a photo and recommends Thai songs that match it.</p>
-          <ul>
-            <li data-i18n="mm.b1">Residual CNN trained on FER2013 (7 emotions) + OpenCV face detection, with a confidence score.</li>
-            <li data-i18n="mm.b2">Ranks songs by cosine similarity on valence, energy and danceability; users can like, save and play via Spotify/YouTube.</li>
-            <li data-i18n="mm.b3">Admin panel: switch AI model versions live, manage the song catalog, and analyse user behaviour.</li>
-          </ul>
-          <div class="chips"><span class="chip">Python</span><span class="chip">TensorFlow/Keras</span><span class="chip">OpenCV</span><span class="chip">Django</span><span class="chip">Genius API</span></div>
-          <div class="card-foot">
-            <a class="link" href="https://github.com/Foku0203/Music-Matcher" target="_blank" rel="noopener"><span data-i18n="cta.code">View code</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          </div>
+          <h3 id="mm-title">Music Matcher</h3>
+          <p data-i18n="mm.lead">A web app that reads your mood from a photo and recommends Thai songs that match it — with an admin panel to manage songs, moods and the AI model itself.</p>
         </div>
-      </article>
-    </div>
+        <div class="case-links">
+          <a class="btn btn-ghost btn-sm" href="https://github.com/Foku0203/Music-Matcher" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+            <span data-i18n="cta.code">View code</span></a>
+        </div>
+      </div>
+      <div class="facts">
+        <div class="fact"><h4 data-i18n="fact.problem">Problem</h4><p data-i18n="mm.problem">Picking music for how you feel takes effort — most apps only recommend from listening history.</p></div>
+        <div class="fact"><h4 data-i18n="fact.built">What I built</h4><p data-i18n="mm.built">Django web app + emotion-recognition CNN + mood-based recommender over 265 Thai songs.</p></div>
+        <div class="fact"><h4 data-i18n="fact.role">My role</h4><p data-i18n-html="mm.role"><b>AI &amp; full-stack</b> — model training, data collection, backend and UI.</p></div>
+        <div class="fact"><h4 data-i18n="fact.model">AI model</h4><p data-i18n-html="mm.quality"><b>Residual CNN</b> on FER2013, 7 emotions, hot-swappable versions.</p></div>
+      </div>
+      <div class="panel">
+        <div class="browser">
+          <div class="browser-bar"><span></span><span></span><span></span><em>music-matcher · app</em></div>
+          <button type="button" id="mmMainBtn" data-gallery="mm-web" data-index="0" aria-label="Enlarge screenshot">
+            <img id="mmMain" src="assets/img/mm-result-happy.webp" alt="Happy mood detected with recommended songs" loading="lazy">
+          </button>
+        </div>
+        <div class="thumbs mm-row" id="mmThumbs">
+          <button class="thumb" type="button" aria-current="true" data-full="assets/img/mm-result-happy.webp" data-src="assets/img/mm-result-happy.webp" data-cap="mcap.happy"><img src="assets/img/mm-result-happy.webp" alt="Happy mood detected with recommended songs" loading="lazy"></button>
+          <button class="thumb" type="button" data-full="assets/img/mm-result-angry.webp" data-src="assets/img/mm-result-angry.webp" data-cap="mcap.angry"><img src="assets/img/mm-result-angry.webp" alt="Angry mood detected with matching songs" loading="lazy"></button>
+          <button class="thumb" type="button" data-full="assets/img/mm-scan.webp" data-src="assets/img/mm-scan.webp" data-cap="mcap.scan"><img src="assets/img/mm-scan.webp" alt="Face scan upload page" loading="lazy"></button>
+          <button class="thumb" type="button" data-full="assets/img/mm-browse.webp" data-src="assets/img/mm-browse.webp" data-cap="mcap.browse"><img src="assets/img/mm-browse.webp" alt="Browse song database" loading="lazy"></button>
+          <button class="thumb" type="button" data-full="assets/img/mm-liked.webp" data-src="assets/img/mm-liked.webp" data-cap="mcap.liked"><img src="assets/img/mm-liked.webp" alt="Liked songs playlist" loading="lazy"></button>
+          <button class="thumb" type="button" data-full="assets/img/mm-ai-model.webp" data-src="assets/img/mm-ai-model.webp" data-cap="mcap.model"><img src="assets/img/mm-ai-model.webp" alt="Admin AI model management" loading="lazy"></button>
+          <button class="thumb" type="button" data-full="assets/img/mm-admin-songs.webp" data-src="assets/img/mm-admin-songs.webp" data-cap="mcap.songs"><img src="assets/img/mm-admin-songs.webp" alt="Admin song database" loading="lazy"></button>
+          <button class="thumb" type="button" data-full="assets/img/mm-categories.webp" data-src="assets/img/mm-categories.webp" data-cap="mcap.cats"><img src="assets/img/mm-categories.webp" alt="Admin mood categories" loading="lazy"></button>
+        </div>
+        <p class="caption" id="mmCap" aria-live="polite" data-i18n="mcap.happy">Scan result — the CNN detects “Happy” and ranks 30 matching Thai songs; users can override the mood.</p>
+      </div>
+      <ul class="highlights">
+        <li data-i18n-html="mm.h1"><b>Computer vision:</b> OpenCV Haar Cascade finds the face, then a residual CNN predicts one of 7 emotions with a confidence score.</li>
+        <li data-i18n-html="mm.h2"><b>Trained myself:</b> FER2013 with class weighting, data augmentation and early stopping to handle imbalanced classes.</li>
+        <li data-i18n-html="mm.h3"><b>Recommendation:</b> maps each emotion to a valence/energy/danceability target and ranks songs by cosine similarity, boosted by mood tags.</li>
+        <li data-i18n-html="mm.h4"><b>Human override:</b> if the scan isn't right, users pick a mood and the list updates instantly.</li>
+        <li data-i18n-html="mm.h5"><b>AI ops:</b> admins upload and switch trained models live (thread-safe reload) without restarting the server.</li>
+        <li data-i18n-html="mm.h6"><b>Data pipeline:</b> built the Thai song catalog via the Genius API, with genres, mood tags and Spotify/YouTube links.</li>
+      </ul>
+      <div class="tech-row">
+        <span class="chip">Python</span><span class="chip">TensorFlow/Keras</span><span class="chip">OpenCV</span><span class="chip">NumPy</span><span class="chip">Django</span><span class="chip">Genius API</span>
+      </div>
+    </article>
   </div>
 </section>
 
