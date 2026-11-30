@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>ปวริศร์ มีแสง — เรซูเม่ นักศึกษาฝึกงาน AI &amp; Automation</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy: #16294a; --accent: #2f5fd0; --ink: #1d2433; --muted: #5b6475; --line: #dfe3ea;
+    --side: #f4f6fa; --chip: #e9eef8;
+  }
+  body { font-family: 'IBM Plex Sans Thai', 'Inter', sans-serif; color: var(--ink); font-size: 8.5pt; line-height: 1.5;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+  .page::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3mm; background: linear-gradient(90deg, var(--navy), var(--accent)); }
+
+  /* ---------- Header ---------- */
+  header { display: grid; grid-template-columns: 30mm 1fr; gap: 7mm; align-items: center; padding: 10mm 12mm 6mm; border-bottom: 1px solid var(--line); }
+  .photo { width: 30mm; height: 38mm; object-fit: cover; border-radius: 2.5mm; display: block; box-shadow: 0 0 0 1px var(--line); }
+  .name-th { font-size: 24pt; font-weight: 700; color: var(--navy); line-height: 1.15; letter-spacing: -.2px; }
+  .name-en { font-family: 'Inter', sans-serif; font-size: 9.5pt; font-weight: 600; letter-spacing: 3px; color: var(--muted); margin-top: .5mm; }
+  .position { display: inline-flex; align-items: center; gap: 2mm; margin-top: 2.5mm; background: var(--navy); color: #fff;
+              font-weight: 600; font-size: 9pt; padding: 1mm 3.5mm; border-radius: 10mm; }
+  .position small { font-weight: 400; opacity: .8; font-size: 8pt; }
+  .contact { display: grid; grid-template-columns: auto auto; gap: 1.2mm 8mm; margin-top: 3mm; justify-content: start; }
+  .contact div { display: flex; align-items: center; gap: 2mm; font-size: 8.4pt; }
+  .contact svg { width: 3.4mm; height: 3.4mm; fill: var(--accent); flex: none; }
+  .contact a { color: inherit; text-decoration: none; }
+
+  /* ---------- Body ---------- */
+  .body { flex: 1; display: grid; grid-template-columns: 1fr 58mm; }
+  main { padding: 5.5mm 7mm 6mm 12mm; }
+  aside { background: var(--side); padding: 5.5mm 8mm 6mm 6.5mm; border-left: 1px solid var(--line); }
+
+  h2 { display: flex; align-items: center; gap: 2.5mm; font-size: 10.5pt; font-weight: 700; color: var(--navy); margin-bottom: 2.5mm; }
+  h2 .en { font-family: 'Inter', sans-serif; font-size: 7pt; font-weight: 600; letter-spacing: 1.6px; color: var(--accent); text-transform: uppercase; }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  section { margin-bottom: 4.5mm; }
+
+  .summary { color: #2b3242; }
+
+  /* Projects */
+  .project { padding-bottom: 3mm; margin-bottom: 3mm; border-bottom: 1px dashed var(--line); }
+  .project:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+  .p-head { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+  .p-title { font-size: 9.8pt; font-weight: 700; color: var(--navy); line-height: 1.3; }
+  .p-title .sub { font-weight: 500; color: var(--ink); }
+  .badge { flex: none; font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 700; letter-spacing: .9px; padding: .5mm 2mm; border-radius: 1mm;
+           color: var(--accent); background: var(--chip); }
+  .badge.hot { color: #fff; background: var(--accent); }
+  .p-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2mm; margin: 1.2mm 0 1.4mm; }
+  .tech { font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 500; color: var(--navy); border: 1px solid #cdd6e6; border-radius: 1mm; padding: 0 1.4mm; background: #fff; }
+  .repo { display: inline-flex; align-items: center; gap: 1mm; margin-left: auto; font-family: 'Inter', sans-serif; font-size: 7pt; color: var(--accent); text-decoration: none; font-weight: 500; }
+  .repo svg { width: 2.8mm; height: 2.8mm; fill: var(--accent); }
+  .project ul { list-style: none; }
+  .project li { position: relative; padding-left: 3.5mm; margin-bottom: .7mm; }
+  .project li::before { content: ""; position: absolute; left: .4mm; top: 1.9mm; width: 1.3mm; height: 1.3mm; border-radius: 50%; background: var(--accent); }
+  .project li b { font-weight: 600; color: var(--navy); }
+
+  /* Sidebar */
+  .kv { display: grid; grid-template-columns: auto 1fr; gap: .6mm 2.5mm; }
+  .kv dt { color: var(--muted); }
+  .kv dd { font-weight: 500; }
+  .edu-school { font-weight: 600; color: var(--navy); }
+  .edu-major { margin: .3mm 0 1.2mm; }
+  .gpa { display: inline-flex; gap: 3mm; }
+  .gpa span { background: #fff; border: 1px solid var(--line); border-radius: 1mm; padding: .2mm 2mm; font-size: 7.8pt; }
+  .gpa b { color: var(--navy); }
+  .skill-group { margin-bottom: 2.6mm; }
+  .skill-group h4 { font-size: 8pt; font-weight: 600; color: var(--navy); margin-bottom: 1mm; }
+  .chips { display: flex; flex-wrap: wrap; gap: 1mm; }
+  .chips span { font-family: 'Inter', 'IBM Plex Sans Thai', sans-serif; font-size: 6.9pt; font-weight: 500; background: #fff; border: 1px solid #d7deea;
+                border-radius: 1mm; padding: .1mm 1.5mm; color: var(--ink); }
+  .nw { white-space: nowrap; }
+  .fit { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5mm; }
+  .fit div { background: var(--side); border: 1px solid var(--line); border-top: 2px solid var(--accent); border-radius: 1.5mm; padding: 2mm 2.5mm; font-size: 7.8pt; line-height: 1.45; color: #2b3242; }
+  .fit b { display: block; font-size: 8.4pt; color: var(--navy); margin-bottom: .6mm; }
+  .highlights li { list-style: none; position: relative; padding-left: 3.5mm; margin-bottom: 1.2mm; }
+  .highlights li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--accent); font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <img class="photo" src="photo_0.png" alt="ปวริศร์ มีแสง">
+    <div>
+      <div class="name-th">ปวริศร์ มีแสง</div>
+      <div class="name-en">POWORIS MEESAENG</div>
+      <div class="position">ตำแหน่งที่สมัคร: นักศึกษาฝึกงาน AI &amp; Automation <small>· AI &amp; Automation Intern</small></div>
+      <div class="contact">
+        <div><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>080-167-8337</div>
+        <div><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg><a href="mailto:poworis.me.66@ubu.ac.th">poworis.me.66@ubu.ac.th</a></div>
+        <div><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>อุบลราชธานี (พร้อมฝึกงานที่กรุงเทพฯ)</div>
+        <div><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg><a href="https://github.com/Foku0203">github.com/Foku0203</a></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="body">
+    <main>
+      <section>
+        <h2>เกี่ยวกับฉัน <span class="en">Profile</span></h2>
+        <p class="summary">นักศึกษาชั้นปีที่ 4 สาขาวิทยาการข้อมูลและนวัตกรรมซอฟต์แวร์ มหาวิทยาลัยอุบลราชธานี
+        ถนัดพัฒนาเครื่องมือที่ใช้ AI ได้ครบตั้งแต่ต้นจนจบ และทดสอบกับโจทย์การใช้งานจริง ผลงานล่าสุดคือ <b>ErgoVision AI</b>
+        ระบบที่ใช้ AI ตรวจจับท่าทางเพื่อประเมินความเสี่ยงด้านการยศาสตร์ของพนักงานโรงงาน ทั้งบนเว็บและมือถือ
+        นอกจากนี้ยังพัฒนาระบบแนะนำเพลงจากอารมณ์บนใบหน้า และระบบเบิกจ่ายอุปกรณ์อัตโนมัติด้วย QR
+        อยากร่วมพัฒนา<span class="nw">แชตบอต</span>และระบบอัตโนมัติให้ลูกค้าจริงกับทีม DeeLabs</p>
+      </section>
+
+      <section>
+        <h2>ผลงาน <span class="en">Projects</span></h2>
+
+        <div class="project">
+          <div class="p-head">
+            <div class="p-title">ErgoVision AI <span class="sub">— ระบบ AI ประเมินท่าทางและความเสี่ยงด้านการยศาสตร์</span></div>
+            <span class="badge hot">AI VISION · NEW</span>
+          </div>
+          <div class="p-meta">
+            <span class="tech">Next.js</span><span class="tech">TypeScript</span><span class="tech">MediaPipe Pose</span><span class="tech">Supabase</span><span class="tech">Flutter</span><span class="tech">Playwright</span>
+            <a class="repo" href="https://github.com/Foku0203/AI-vision"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>Foku0203/AI-vision</a>
+          </div>
+          <ul>
+            <li>พัฒนาเว็บแอป (PWA) และแอป Flutter สำหรับสายการผลิตในโรงงาน หัวหน้างานถ่ายรูปหรือวิดีโอพนักงาน แล้ว MediaPipe ตรวจจับข้อต่อ 33 จุดในเบราว์เซอร์ จากนั้นคำนวณมุมข้อต่อเป็นคะแนนความเสี่ยง <b>RULA และ REBA</b> ได้ในครั้งเดียว</li>
+            <li>วิเคราะห์วิดีโอทั้งคลิป แสดงคะแนนตามช่วงเวลาและชี้เฟรมที่เสี่ยงที่สุด ผู้เชี่ยวชาญต้องตรวจทานก่อนยืนยันผลทุกครั้ง และระบบเบลอใบหน้าก่อนจัดเก็บตาม PDPA</li>
+            <li>ทำ workflow อัตโนมัติครบวงจร: QR ประจำสถานีงานและ QR login, การอนุมัติตาม 6 บทบาทที่บังคับสิทธิ์ด้วย Supabase RLS, sync ข้ามอุปกรณ์แบบ real-time (~3 วินาที), <b>สร้างรายงาน PDF ภาษาไทยอัตโนมัติ</b>, แดชบอร์ด และติดตามงานแก้ไข</li>
+            <li><b>ทดสอบจากการใช้งานจริง:</b> unit test 28, e2e 16, Flutter test 23 ข้อ, UAT 6 บทบาท × 10 หน้า รวม 25 สถานการณ์ และ QA 28 เคส (XSS, CSV injection, WCAG AA) พร้อม<b>เขียนสเปกและคู่มือ README</b> ให้ทีมทำงานต่อได้</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <div class="p-head">
+            <div class="p-title">Music Matcher <span class="sub">— ระบบ AI แนะนำเพลงจากอารมณ์บนใบหน้า</span></div>
+            <span class="badge">AI VISION</span>
+          </div>
+          <div class="p-meta">
+            <span class="tech">Python</span><span class="tech">TensorFlow/Keras</span><span class="tech">OpenCV</span><span class="tech">Django</span><span class="tech">Genius API</span>
+            <a class="repo" href="https://github.com/Foku0203/Music-Matcher"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>Foku0203/Music-Matcher</a>
+          </div>
+          <ul>
+            <li><b>Computer Vision:</b> ผู้ใช้อัปโหลดรูป OpenCV Haar Cascade ตรวจจับใบหน้า แล้วโมเดล Residual CNN ที่เทรนด้วย FER2013 (7 อารมณ์ ใช้ class weighting, augmentation, early stopping) ทำนายอารมณ์พร้อมค่าความมั่นใจ</li>
+            <li><b>ระบบแนะนำ:</b> แปลงอารมณ์เป็นเวกเตอร์เป้าหมาย (valence, energy, danceability) แล้วจัดอันดับเพลงด้วย cosine similarity และเพิ่มคะแนนเมื่อ mood tag ตรงกัน</li>
+            <li><b>ข้อมูลและระบบผู้ดูแล:</b> สร้างคลังเพลงไทยผ่าน Genius API ผู้ดูแลสลับเวอร์ชันโมเดลได้ขณะระบบทำงาน (thread-safe) และดูแดชบอร์ดการกดถูกใจ/ไม่ถูกใจของผู้ใช้</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <div class="p-head">
+            <div class="p-title">PPE SMART <span class="sub">— ระบบเบิกจ่ายอุปกรณ์ป้องกันส่วนบุคคลอัตโนมัติ</span></div>
+            <span class="badge">AUTOMATION</span>
+          </div>
+          <div class="p-meta">
+            <span class="tech">Django REST</span><span class="tech">Flutter</span><span class="tech">PostgreSQL</span><span class="tech">GitHub Actions</span>
+            <a class="repo" href="https://github.com/Foku0203/PPE"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>Foku0203/PPE</a>
+          </div>
+          <ul>
+            <li>พัฒนา workflow ขอเบิก → อนุมัติ → จ่ายอุปกรณ์ สำหรับผู้ใช้ 5 บทบาท ตรวจสิทธิ์การเบิกอัตโนมัติ และจองสต็อกแบบ FEFO (หมดอายุก่อน จ่ายก่อน) <b>ทำงานคล้ายระบบจอง</b></li>
+            <li>รับอุปกรณ์ด้วย QR แบบใช้ครั้งเดียว แอป Flutter เก็บคำขอไว้ในคิวเมื่อออฟไลน์ และ sync อัตโนมัติเมื่อกลับมาออนไลน์</li>
+            <li>เขียนเทสต์ backend 24 ข้อ และ Flutter 26 ข้อ รันอัตโนมัติผ่าน GitHub Actions CI ทุกครั้งที่ push โค้ด</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>ความพร้อมสำหรับตำแหน่งนี้ <span class="en">Fit</span></h2>
+        <div class="fit">
+          <div><b>AI ใช้งานจริง</b>Computer vision 2 ระบบ ตั้งแต่โมเดลจนถึงแอปที่ผู้ใช้ใช้ได้</div>
+          <div><b>ระบบอัตโนมัติ</b>Workflow อนุมัติ, จองสต็อก, QR และสร้างเอกสาร PDF อัตโนมัติ</div>
+          <div><b>ทดสอบ &amp; คู่มือ</b>UAT, QA, test อัตโนมัติ และ README ให้ทีมใช้งานต่อได้</div>
+        </div>
+      </section>
+    </main>
+
+    <aside>
+      <section>
+        <h2>การฝึกงาน <span class="en">Internship</span></h2>
+        <dl class="kv">
+          <dt>ระยะเวลา</dt><dd>ม.ค. – พ.ค. 2570</dd>
+          <dt>รูปแบบ</dt><dd>On-site / Hybrid</dd>
+          <dt>สถานที่</dt><dd>กรุงเทพฯ (ลาดพร้าว)</dd>
+        </dl>
+      </section>
+
+      <section>
+        <h2>การศึกษา <span class="en">Education</span></h2>
+        <div class="edu-school">มหาวิทยาลัยอุบลราชธานี</div>
+        <div class="edu-major">วิทยาศาสตรบัณฑิต สาขาวิทยาการข้อมูลและนวัตกรรมซอฟต์แวร์ <span style="color:var(--muted)">(Data Science and Software Innovation)</span></div>
+        <div class="gpa"><span>GPAX <b>3.12</b></span><span>จบ <b>2570</b></span></div>
+      </section>
+
+      <section>
+        <h2>ทักษะ <span class="en">Skills</span></h2>
+        <div class="skill-group"><h4>AI / Computer Vision</h4>
+          <div class="chips"><span>MediaPipe Pose</span><span>TensorFlow/Keras</span><span>CNN</span><span>OpenCV</span><span>Face detection</span></div></div>
+        <div class="skill-group"><h4>Machine Learning &amp; Data</h4>
+          <div class="chips"><span>scikit-learn</span><span>NumPy</span><span>pandas</span><span>Recommendation</span><span>SQL</span></div></div>
+        <div class="skill-group"><h4>ระบบอัตโนมัติ &amp; Workflow</h4>
+          <div class="chips"><span>n8n</span><span>Dagster</span><span>ETL</span><span>GitHub Actions CI</span><span>AI-assisted dev (Claude, Copilot)</span></div></div>
+        <div class="skill-group"><h4>เว็บ, API &amp; Backend</h4>
+          <div class="chips"><span>Next.js</span><span>TypeScript</span><span>Django REST</span><span>FastAPI</span><span>Supabase</span><span>PostgreSQL</span><span>Docker</span></div></div>
+        <div class="skill-group"><h4>Mobile</h4>
+          <div class="chips"><span>Flutter / Dart</span><span>PWA</span></div></div>
+        <div class="skill-group"><h4>การทดสอบ &amp; QA</h4>
+          <div class="chips"><span>Vitest</span><span>Playwright</span><span>Flutter test</span><span>UAT</span><span>WCAG AA</span></div></div>
+        <div class="skill-group"><h4>ภาษาโปรแกรม</h4>
+          <div class="chips"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span><span>Dart</span></div></div>
+      </section>
+    </aside>
+  </div>
+</div>
+</body>
+</html>

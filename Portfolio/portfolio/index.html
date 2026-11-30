@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poworis Meesaeng — AI &amp; Automation Developer</title>
+<meta name="description" content="Portfolio of Poworis Meesaeng: AI vision apps, chatbots and automation systems built end to end.">
+<meta property="og:title" content="Poworis Meesaeng — AI & Automation Developer">
+<meta property="og:description" content="AI vision apps, chatbots and automation systems — from the model to the app people use.">
+<meta property="og:image" content="assets/img/ergo-dashboard-thumb.webp">
+<meta name="theme-color" content="#3557e8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%233557e8'/%3E%3Cstop offset='1' stop-color='%237c4dff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='26' fill='white' text-anchor='middle'%3EPM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  // Apply saved theme/lang before paint to avoid a flash
+  (function () {
+    try {
+      var t = localStorage.getItem('pm-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', t);
+      var l = localStorage.getItem('pm-lang'); if (l === 'th') document.documentElement.lang = 'th';
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<!-- ================= Header ================= -->
+<header class="header" id="top">
+  <div class="container">
+    <a class="brand" href="#top" aria-label="Poworis Meesaeng — home">
+      <span class="brand-mark">PM</span><span>Poworis M.</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#chatbots" data-i18n="nav.chatbots">Chatbots</a>
+      <a href="#building" data-i18n="nav.building">Now building</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="th" aria-pressed="false">TH</button>
+      </div>
+      <button class="icon-btn theme-btn" type="button" id="themeBtn" aria-label="Toggle dark mode">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="assets/files/Poworis_Meesaeng_Resume.pdf" target="_blank" rel="noopener" data-i18n="cta.resumeShort">Résumé</a>
+      <button class="icon-btn menu-btn" type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- ================= Hero ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">Open to an AI &amp; Automation internship · Jan – May 2027</span></span>
+      <h1 data-i18n-html="hero.title">I build AI tools that <span class="grad">solve real problems</span> — from the model to the app.</h1>
+      <p class="lead" data-i18n="hero.lead">4th-year Data Science &amp; Software Innovation student at Ubon Ratchathani University. I turn computer vision, chatbots and workflow automation into products people can actually use — and I test them like they're going to production.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#work"><span data-i18n="cta.work">View my work</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></a>
+        <a class="btn btn-ghost" href="assets/files/Poworis_Meesaeng_Resume.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg>
+          <span data-i18n="cta.resume">Download résumé</span></a>
+        <a class="btn btn-ghost" href="https://github.com/Foku0203" target="_blank" rel="noopener" aria-label="GitHub profile">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+          GitHub</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>2</b><span data-i18n="stat.vision">AI vision apps</span></div>
+        <div class="stat"><b>117</b><span data-i18n="stat.tests">automated tests written</span></div>
+        <div class="stat"><b>6</b><span data-i18n="stat.roles">user roles in one workflow</span></div>
+      </div>
+    </div>
+    <div class="profile-card">
+      <img src="assets/img/profile.webp" alt="Portrait of Poworis Meesaeng" width="177" height="227">
+      <div class="profile-meta">
+        <strong>Poworis Meesaeng</strong>
+        <span data-i18n="hero.role">AI &amp; Automation · Ubon Ratchathani University</span>
+      </div>
+      <div class="float f1"><i style="background:#eaf0ff">🦴</i>MediaPipe Pose</div>
+      <div class="float f2"><i style="background:#e6f8ee">💬</i>LINE Bot</div>
+      <div class="float f3"><i style="background:#fdeef6">⚙️</i>n8n</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Featured: ErgoVision ================= -->
+<section class="block alt" id="work">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="kicker" data-i18n="work.kicker">01 — Featured project</div>
+        <h2 data-i18n="work.title">Selected work</h2>
+      </div>
+      <p data-i18n="work.sub">Every project below was designed, built and tested by me — model, backend, web and mobile.</p>
+    </div>
+
+    <article class="case reveal" aria-labelledby="ergo-title">
+      <div class="case-top">
+        <div>
+          <span class="tag hot">AI Vision · New</span>
+          <h3 id="ergo-title">ErgoVision AI</h3>
+          <p data-i18n="ergo.lead">An AI posture-assessment platform for factories. A supervisor films a worker, the AI finds 33 body landmarks, and the app scores ergonomic risk with the RULA and REBA standards — then tracks the fix until the workstation is safe.</p>
+        </div>
+        <div class="case-links">
+          <a class="btn btn-ghost btn-sm" href="https://github.com/Foku0203/AI-vision" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+            <span data-i18n="cta.code">View code</span></a>
+        </div>
+      </div>
+
+      <div class="facts">
+        <div class="fact"><h4 data-i18n="fact.problem">Problem</h4><p data-i18n="ergo.problem">Manual RULA/REBA checks are slow, paper-based and hard to follow up.</p></div>
+        <div class="fact"><h4 data-i18n="fact.built">What I built</h4><p data-i18n="ergo.built">Web app (PWA) + Flutter app, shared cloud database, real-time sync.</p></div>
+        <div class="fact"><h4 data-i18n="fact.role">My role</h4><p data-i18n-html="ergo.role"><b>Solo developer</b> — spec, UI, AI pipeline, backend, testing, docs.</p></div>
+        <div class="fact"><h4 data-i18n="fact.quality">Quality</h4><p data-i18n-html="ergo.quality"><b>67 automated tests</b>, UAT (25 scenarios) and 28 QA cases.</p></div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="ErgoVision screenshots">
+        <button class="tab" role="tab" id="tab-web" aria-controls="panel-web" aria-selected="true" data-i18n="tab.web">Web dashboard</button>
+        <button class="tab" role="tab" id="tab-mobile" aria-controls="panel-mobile" aria-selected="false" tabindex="-1" data-i18n="tab.mobile">Mobile app</button>
+      </div>
+
+      <div class="panel" id="panel-web" role="tabpanel" aria-labelledby="tab-web">
+        <div class="browser">
+          <div class="browser-bar"><span></span><span></span><span></span><em>ergovision · app</em></div>
+          <button type="button" id="ergoMainBtn" data-gallery="ergo-web" data-index="0" aria-label="Enlarge screenshot">
+            <img id="ergoMain" src="assets/img/ergo-dashboard-thumb.webp" alt="ErgoVision dashboard" loading="lazy">
+          </button>
+        </div>
+        <div class="thumbs" id="ergoThumbs">
+          <button class="thumb" type="button" aria-current="true" data-full="assets/img/ergo-dashboard.webp" data-src="assets/img/ergo-dashboard-thumb.webp" data-cap="cap.dash"><img src="assets/img/ergo-dashboard-thumb.webp" alt="Dashboard" loading="lazy"></button>
+          <button class="thumb" type="button" data-full="assets/img/ergo-assessment.webp" data-src="assets/img/ergo-assessment-thumb.webp" data-cap="cap.assess"><img src="assets/img/ergo-assessment-thumb.webp" alt="Assessment result" loading="lazy"></button>
+          <button class="thumb" type="button" data-full="assets/img/ergo-stations.webp" data-src="assets/img/ergo-stations.webp" data-cap="cap.stations"><img src="assets/img/ergo-stations.webp" alt="Workstations with QR codes" loading="lazy"></button>
+          <button class="thumb" type="button" data-full="assets/img/ergo-actions.webp" data-src="assets/img/ergo-actions.webp" data-cap="cap.actions"><img src="assets/img/ergo-actions.webp" alt="Corrective action board" loading="lazy"></button>
+          <button class="thumb" type="button" data-full="assets/img/ergo-history.webp" data-src="assets/img/ergo-history.webp" data-cap="cap.history"><img src="assets/img/ergo-history.webp" alt="Assessment history" loading="lazy"></button>
+          <button class="thumb" type="button" data-full="assets/img/ergo-login.webp" data-src="assets/img/ergo-login.webp" data-cap="cap.login"><img src="assets/img/ergo-login.webp" alt="Login with QR" loading="lazy"></button>
+        </div>
+        <p class="caption" id="ergoCap" aria-live="polite" data-i18n="cap.dash">Dashboard — KPIs, body-map hot spots, scores by department and monthly trends.</p>
+      </div>
+
+      <div class="panel" id="panel-mobile" role="tabpanel" aria-labelledby="tab-mobile" hidden>
+        <div class="phones" data-gallery-group="ergo-mobile">
+          <figure class="phone"><button type="button" data-gallery="ergo-mobile" data-index="0"><img src="assets/img/ergo-m-upload.webp" alt="Step 1 — job info and photo" loading="lazy"></button><figcaption><b>STEP 1</b><span data-i18n="m.s1">Job info &amp; photo/video</span></figcaption></figure>
+          <figure class="phone"><button type="button" data-gallery="ergo-mobile" data-index="1"><img src="assets/img/ergo-m-frames.webp" alt="Step 2 — pick frames" loading="lazy"></button><figcaption><b>STEP 2</b><span data-i18n="m.s2">AI suggests the riskiest frames</span></figcaption></figure>
+          <figure class="phone"><button type="button" data-gallery="ergo-mobile" data-index="2"><img src="assets/img/ergo-m-pose.webp" alt="Step 3 — AI pose detection" loading="lazy"></button><figcaption><b>STEP 3</b><span data-i18n="m.s3">AI measures joint angles</span></figcaption></figure>
+          <figure class="phone"><button type="button" data-gallery="ergo-mobile" data-index="3"><img src="assets/img/ergo-m-factors.webp" alt="Step 4 — extra factors" loading="lazy"></button><figcaption><b>STEP 4</b><span data-i18n="m.s4">Human review &amp; load factors</span></figcaption></figure>
+          <figure class="phone"><button type="button" data-gallery="ergo-mobile" data-index="4"><img src="assets/img/ergo-m-rula.webp" alt="Step 5 — RULA result" loading="lazy"></button><figcaption><b>STEP 5</b><span data-i18n="m.s5">RULA / REBA score &amp; action level</span></figcaption></figure>
+          <figure class="phone"><button type="button" data-gallery="ergo-mobile" data-index="5"><img src="assets/img/ergo-m-supervisor.webp" alt="Supervisor home" loading="lazy"></button><figcaption><b>SUPERVISOR</b><span data-i18n="m.sup">Department overview &amp; QR scan</span></figcaption></figure>
+          <figure class="phone"><button type="button" data-gallery="ergo-mobile" data-index="6"><img src="assets/img/ergo-m-worker.webp" alt="Worker view" loading="lazy"></button><figcaption><b>WORKER</b><span data-i18n="m.wrk">Own confirmed results only</span></figcaption></figure>
+        </div>
+      </div>
+
+      <ul class="highlights">
+        <li data-i18n-html="ergo.h1"><b>On-device AI:</b> MediaPipe Pose runs in the browser, so raw video never leaves the phone by default.</li>
+        <li data-i18n-html="ergo.h2"><b>Human-in-the-loop:</b> AI proposes angles and scores; the safety officer reviews and confirms every result.</li>
+        <li data-i18n-html="ergo.h3"><b>Automated workflow:</b> QR per workstation, 6-role approvals enforced by row-level security, auto-generated Thai PDF reports.</li>
+        <li data-i18n-html="ergo.h4"><b>Privacy by design:</b> faces are blurred before storage, with PDPA consent and data-retention settings.</li>
+        <li data-i18n-html="ergo.h5"><b>Tested for real use:</b> 28 unit, 16 Playwright e2e and 23 Flutter tests; 6 roles × 10 pages of UAT; XSS, CSV-injection and WCAG AA checks.</li>
+        <li data-i18n-html="ergo.h6"><b>Documented:</b> full spec and README so teammates (and AI coding assistants) can continue the work.</li>
+      </ul>
+      <div class="tech-row">
+        <span class="chip">Next.js 15</span><span class="chip">TypeScript</span><span class="chip">MediaPipe Pose</span><span class="chip">Supabase · RLS · Realtime</span><span class="chip">Flutter</span><span class="chip">PWA</span><span class="chip">Vitest</span><span class="chip">Playwright</span>
+      </div>
+    </article>
+
+    <!-- Other projects -->
+    <div class="grid-2" style="margin-top:24px">
+      <article class="card reveal">
+        <div class="card-media short">
+          <div class="flow" aria-label="Music Matcher pipeline">
+            <div class="node"><i>📷</i><span data-i18n="mm.f1">Photo</span></div><span class="arrow">→</span>
+            <div class="node"><i>🙂</i><span data-i18n="mm.f2">Face detect</span></div><span class="arrow">→</span>
+            <div class="node ai"><i>🧠</i><span>CNN · 7 moods</span></div><span class="arrow">→</span>
+            <div class="node"><i>🎵</i><span data-i18n="mm.f4">Thai songs</span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="tag">AI Vision</span>
+          <h3>Music Matcher</h3>
+          <p data-i18n="mm.lead">A web app that reads your mood from a photo and recommends Thai songs that match it.</p>
+          <ul>
+            <li data-i18n="mm.b1">Residual CNN trained on FER2013 (7 emotions) + OpenCV face detection, with a confidence score.</li>
+            <li data-i18n="mm.b2">Ranks songs by cosine similarity on valence, energy and danceability; users can like, save and play via Spotify/YouTube.</li>
+            <li data-i18n="mm.b3">Admin panel: switch AI model versions live, manage the song catalog, and analyse user behaviour.</li>
+          </ul>
+          <div class="chips"><span class="chip">Python</span><span class="chip">TensorFlow/Keras</span><span class="chip">OpenCV</span><span class="chip">Django</span><span class="chip">Genius API</span></div>
+          <div class="card-foot">
+            <a class="link" href="https://github.com/Foku0203/Music-Matcher" target="_blank" rel="noopener"><span data-i18n="cta.code">View code</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-media short">
+          <div class="flow" aria-label="PPE SMART workflow">
+            <div class="node"><i>📝</i><span data-i18n="ppe.f1">Request</span></div><span class="arrow">→</span>
+            <div class="node"><i>✅</i><span data-i18n="ppe.f2">Approve</span></div><span class="arrow">→</span>
+            <div class="node ai"><i>📦</i><span data-i18n="ppe.f3">Reserve stock</span></div><span class="arrow">→</span>
+            <div class="node"><i>🔳</i><span data-i18n="ppe.f4">QR dispense</span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="tag">Automation</span>
+          <h3>PPE SMART</h3>
+          <p data-i18n="ppe.lead">An automated requisition system for personal protective equipment — like a booking system for safety gear.</p>
+          <ul>
+            <li data-i18n="ppe.b1">Request → approve → dispense workflow for 5 roles, with automatic entitlement checks.</li>
+            <li data-i18n="ppe.b2">Reserves stock first-expiry-first-out (FEFO); workers collect with a one-time QR code.</li>
+            <li data-i18n="ppe.b3">Works offline and syncs later; 24 backend + 26 Flutter tests in GitHub Actions CI.</li>
+          </ul>
+          <div class="chips"><span class="chip">Django REST</span><span class="chip">Flutter</span><span class="chip">PostgreSQL</span><span class="chip">GitHub Actions</span></div>
+          <div class="card-foot">
+            <a class="link" href="https://github.com/Foku0203/PPE" target="_blank" rel="noopener"><span data-i18n="cta.code">View code</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Chatbots & automation ================= -->
+<section class="block" id="chatbots">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="kicker" data-i18n="chat.kicker">02 — Chatbots &amp; automation</div>
+        <h2 data-i18n="chat.title">Bots that talk to real users</h2>
+      </div>
+      <p data-i18n="chat.sub">Connecting logic and AI to the chat apps people already use every day.</p>
+    </div>
+    <div class="grid-2">
+      <article class="card reveal">
+        <div class="card-media chat-media">
+          <button type="button" data-gallery="line" data-index="0"><img src="assets/img/line-console.webp" alt="LINE Developers console — Messaging API channel" loading="lazy"></button>
+          <button type="button" data-gallery="line" data-index="1"><img src="assets/img/line-welcome.webp" alt="LINE bot greeting message" loading="lazy"></button>
+          <button type="button" data-gallery="line" data-index="2"><img src="assets/img/line-score.webp" alt="LINE bot replying with a student's score" loading="lazy"></button>
+        </div>
+        <div class="card-body">
+          <span class="tag">LINE Messaging API</span>
+          <h3 data-i18n="line.title">“Kapook” — LINE score-lookup bot</h3>
+          <p data-i18n="line.lead">A LINE Official Account bot: students send their ID and instantly get their score back.</p>
+          <ul>
+            <li data-i18n="line.b1">Set up the Messaging API channel, webhook and auto-greeting in LINE Developers.</li>
+            <li data-i18n="line.b2">Validates input — asks again for a wrong format and replies “student not found” for unknown IDs.</li>
+          </ul>
+          <div class="chips"><span class="chip">LINE Messaging API</span><span class="chip">Webhook</span><span class="chip">Chatbot</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-media short">
+          <div class="flow" aria-label="n8n automation flow">
+            <div class="node"><i>💬</i><span data-i18n="n8n.f1">Message</span></div><span class="arrow">→</span>
+            <div class="node ai"><i>⚙️</i><span>n8n</span></div><span class="arrow">→</span>
+            <div class="node"><i>🧠</i><span data-i18n="n8n.f3">Classifier API</span></div><span class="arrow">→</span>
+            <div class="node"><i>📋</i><span>To-do · Summary</span></div>
+          </div>
+        </div>
+        <div class="card-body">
+          <span class="tag">n8n · Automation</span>
+          <h3 data-i18n="n8n.title">n8n chatbot &amp; workflow automation</h3>
+          <p data-i18n="n8n.lead">I build chatbots and automated workflows in n8n — and back them with my own AI services when off-the-shelf nodes aren't enough.</p>
+          <ul>
+            <li data-i18n="n8n.b1">Thai text classifier (PyThaiNLP + TF-IDF + SVM) that sorts messages into To-do, Summarize or Other.</li>
+            <li data-i18n="n8n.b2">Served as a FastAPI endpoint returning the label and probabilities, ready for an n8n HTTP node.</li>
+          </ul>
+          <div class="chips"><span class="chip">n8n</span><span class="chip">FastAPI</span><span class="chip">scikit-learn</span><span class="chip">PyThaiNLP</span></div>
+          <div class="card-foot">
+            <a class="link" href="https://github.com/Foku0203/n8n" target="_blank" rel="noopener"><span data-i18n="cta.code">View code</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Now building ================= -->
+<section class="block alt" id="building">
+  <div class="container wip-wrap">
+    <div class="wip-text reveal">
+      <div class="kicker" data-i18n="wip.kicker">03 — Now building</div>
+      <h3 data-i18n="wip.title">A multiplayer drawing &amp; gallery game on Roblox</h3>
+      <span class="tag wip" data-i18n="wip.tag">In development · release planned</span>
+      <p style="margin-top:16px" data-i18n="wip.lead">Players draw, compete and vote, then show their work in a personal gallery they can decorate. I'm building it with AI as a pair programmer (Claude), from game systems and scripts to testing — and I plan to publish it on Roblox.</p>
+      <ul class="modes">
+        <li><i>🎨</i><span data-i18n="wip.m1">Timed &amp; freestyle drawing rooms</span></li>
+        <li><i>⚔️</i><span data-i18n="wip.m2">1-on-1 drawing duels</span></li>
+        <li><i>⭐</i><span data-i18n="wip.m3">Voting room</span></li>
+        <li><i>🖼️</i><span data-i18n="wip.m4">Personal gallery &amp; decorations</span></li>
+      </ul>
+      <div class="chips"><span class="chip">Roblox Studio</span><span class="chip">Luau</span><span class="chip">Claude (AI pair programming)</span><span class="chip">Game UI/UX</span></div>
+    </div>
+    <div class="mosaic reveal">
+      <button type="button" data-gallery="roblox" data-index="0"><img src="assets/img/roblox-modes.webp" alt="Game lobby with mode menu" loading="lazy"></button>
+      <button type="button" data-gallery="roblox" data-index="1"><img src="assets/img/roblox-lobby.webp" alt="Main lobby" loading="lazy"></button>
+      <button type="button" data-gallery="roblox" data-index="2"><img src="assets/img/roblox-mygallery.webp" alt="Personal gallery" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Skills ================= -->
+<section class="block" id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="kicker" data-i18n="skills.kicker">04 — Toolbox</div>
+        <h2 data-i18n="skills.title">Skills &amp; tools</h2>
+      </div>
+      <p data-i18n="skills.sub">What I reach for to take an idea from prototype to something people can rely on.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill reveal"><div class="skill-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>AI &amp; Computer Vision</h3><div class="chips"><span class="chip">MediaPipe</span><span class="chip">TensorFlow/Keras</span><span class="chip">CNN</span><span class="chip">OpenCV</span><span class="chip">scikit-learn</span><span class="chip">PyThaiNLP</span></div></div>
+      <div class="skill reveal"><div class="skill-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3 data-i18n="sk.chat">Chatbots &amp; Automation</h3><div class="chips"><span class="chip">LINE Messaging API</span><span class="chip">n8n</span><span class="chip">Webhooks</span><span class="chip">Dagster</span><span class="chip">GitHub Actions</span></div></div>
+      <div class="skill reveal"><div class="skill-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div>
+        <h3 data-i18n="sk.web">Web &amp; Backend</h3><div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Django REST</span><span class="chip">FastAPI</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span></div></div>
+      <div class="skill reveal"><div class="skill-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+        <h3>Mobile</h3><div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">PWA</span><span class="chip">Offline sync</span></div></div>
+      <div class="skill reveal"><div class="skill-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <h3 data-i18n="sk.qa">Testing &amp; Quality</h3><div class="chips"><span class="chip">Vitest</span><span class="chip">Playwright</span><span class="chip">Flutter test</span><span class="chip">UAT</span><span class="chip">WCAG AA</span></div></div>
+      <div class="skill reveal"><div class="skill-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6l-5 3.6 1.9-5.8L4 8.8h6.1z"/></svg></div>
+        <h3 data-i18n="sk.ai">AI-assisted development</h3><div class="chips"><span class="chip">Claude</span><span class="chip">GitHub Copilot</span><span class="chip">Spec-driven prompts</span><span class="chip">Roblox Studio</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= About ================= -->
+<section class="block alt" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="kicker" data-i18n="about.kicker">05 — About</div>
+        <h2 data-i18n="about.title">A bit more about me</h2>
+      </div>
+    </div>
+    <div class="about">
+      <div class="panel-card reveal">
+        <h3 data-i18n="about.edu">Education &amp; availability</h3>
+        <dl class="kv">
+          <dt data-i18n="about.uni">University</dt><dd data-i18n="about.uniVal">Ubon Ratchathani University</dd>
+          <dt data-i18n="about.major">Major</dt><dd>Data Science &amp; Software Innovation</dd>
+          <dt>GPAX</dt><dd>3.12</dd>
+          <dt data-i18n="about.grad">Graduation</dt><dd>2027</dd>
+          <dt data-i18n="about.intern">Internship</dt><dd data-i18n="about.internVal">Jan – May 2027 · On-site or hybrid (Bangkok)</dd>
+        </dl>
+      </div>
+      <div class="panel-card reveal">
+        <h3 data-i18n="about.why">What drives me</h3>
+        <ul class="interests">
+          <li><i>🤖</i><span data-i18n="about.i1">I love games where you talk with AI characters — they got me curious about how conversational AI can feel natural and genuinely helpful.</span></li>
+          <li><i>🛠️</i><span data-i18n="about.i2">I enjoy turning messy manual processes into simple, automated flows that save people time.</span></li>
+          <li><i>🧪</i><span data-i18n="about.i3">I care about the last mile: tests, docs and a UI that real users understand.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Contact ================= -->
+<section class="block" id="contact">
+  <div class="container">
+    <div class="contact-card reveal">
+      <h2 data-i18n="contact.title">Let's build something useful together.</h2>
+      <p data-i18n="contact.sub">I'm looking for an AI &amp; Automation internship from January to May 2027. The fastest way to reach me is email.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:poworis.me.66@ubu.ac.th">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          poworis.me.66@ubu.ac.th</a>
+        <a class="btn btn-ghost" href="assets/files/Poworis_Meesaeng_Resume.pdf" target="_blank" rel="noopener" data-i18n="cta.resume">Download résumé</a>
+        <a class="btn btn-ghost" href="https://github.com/Foku0203" target="_blank" rel="noopener">github.com/Foku0203</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <span>© 2026 Poworis Meesaeng</span>
+    <span data-i18n="footer.note">Designed &amp; built by me · Hosted on GitHub Pages</span>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <div class="lb-inner">
+    <img id="lbImg" src="" alt="">
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <button class="lb-btn lb-prev" type="button" id="lbPrev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+  <button class="lb-btn lb-next" type="button" id="lbNext" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+</dialog>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
